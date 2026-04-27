@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/home/Rodrigues/led-ISR/build/CMakeFiles/bootloader
+/home/Rodrigues/led-ISR/build/CMakeFiles/bootloader.rule
+/home/Rodrigues/led-ISR/build/CMakeFiles/bootloader-complete.rule
+/home/Rodrigues/led-ISR/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/home/Rodrigues/led-ISR/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/home/Rodrigues/led-ISR/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/home/Rodrigues/led-ISR/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/home/Rodrigues/led-ISR/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/home/Rodrigues/led-ISR/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/home/Rodrigues/led-ISR/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

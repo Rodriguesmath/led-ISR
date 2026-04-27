@@ -1,0 +1,2 @@
+source /home/Rodrigues/led-ISR/build/bootloader/gdbinit/symbols
+source /home/Rodrigues/led-ISR/build/bootloader/gdbinit/connect

@@ -1,0 +1,2 @@
+source /home/Rodrigues/led-ISR/build/gdbinit/symbols
+source /home/Rodrigues/led-ISR/build/gdbinit/connect
